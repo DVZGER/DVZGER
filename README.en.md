@@ -2,14 +2,14 @@
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile-m-en.png">
-  <img src="assets/profile-en.png" alt="Daniil Agafonov · Full-stack developer · DRAGAI">
+  <img src="assets/profile-en.png" alt="DVZGER · Full-stack developer · DRAGAI">
 </picture>
 
 I build web applications and integrate AI into day-to-day operations. I start by finding out who makes each decision and what information they need. I design the API, interface and tests, then take the product from prototype to production and support.
 
 ## [CoachFlow ↗](https://github.com/DVZGER/coachflow-showcase/blob/main/README.en.md)
 
-**A platform for coaches and their clients on Telegram.** I designed and built it as a solo developer.
+**A platform for coaches and their clients on Telegram.** Personal project.
 
 Coaches use the **Telegram Mini App (TMA)** to build training plans, manage their calendars and track progress. Clients confirm sessions in the bot chat, then open the Mini App during a workout to log weights and reps.
 
