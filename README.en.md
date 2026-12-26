@@ -9,9 +9,9 @@ I build web applications and integrate AI into day-to-day operations. I start by
 
 ## [CoachFlow ↗](https://github.com/DVZGER/coachflow-showcase/blob/main/README.en.md)
 
-**A platform for coaches and their clients.** I designed and built it as a solo developer.
+**A platform for coaches and their clients on Telegram.** I designed and built it as a solo developer.
 
-Coaches plan training cycles, manage bookings and track results. Clients confirm sessions in Telegram and log their sets in the app.
+Coaches use the **Telegram Mini App (TMA)** to build training plans, manage their calendars and track progress. Clients confirm sessions in the bot chat, then open the Mini App during a workout to log weights and reps.
 
 | Problem | My approach |
 | --- | --- |
@@ -19,7 +19,7 @@ Coaches plan training cycles, manage bookings and track results. Clients confirm
 | [A client lifts less than planned](https://github.com/DVZGER/coachflow-showcase/blob/main/README.en.md#analytics) | The strength profile uses the recorded result even when it falls below the target. |
 | [A coach needs a weekly summary](https://github.com/DVZGER/coachflow-showcase/blob/main/README.en.md#ai-and-integrations) | The service compares training loads and body measurements. A language model explains the figures. |
 
-`TypeScript` `Next.js` `React` `PostgreSQL` `Telegram Bot API` `RAG`
+`TypeScript` `Next.js` `React` `PostgreSQL` `Telegram Mini App` `Telegram Bot API` `RAG`
 
 [**Explore CoachFlow →**](https://github.com/DVZGER/coachflow-showcase/blob/main/README.en.md) &nbsp; · &nbsp; [BPMN and UML](https://github.com/DVZGER/coachflow-showcase/blob/main/README.en.md#bpmn-and-uml) &nbsp; · &nbsp; [Code quality](https://github.com/DVZGER/coachflow-showcase/blob/main/README.en.md#code-quality)
 
